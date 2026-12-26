@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>合同会社デュナシス | Dunasis LLC</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --text: #182230;
+      --muted: #5b687a;
+      --accent: #1d4ed8;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; font-size: 1.05rem; }
+    .nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 0.92rem; }
+    .nav a:hover { color: var(--accent); }
+    main { max-width: 860px; margin: 0 auto; padding: 48px 24px 72px; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px 36px;
+      margin-bottom: 28px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: var(--accent);
+      background: #eff6ff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 10px; font-size: 1.9rem; line-height: 1.35; }
+    .lead { margin: 0; color: var(--muted); font-size: 1rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 1.08rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .info {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 36px;
+    }
+    .info h2 { margin: 0 0 16px; font-size: 1.15rem; }
+    dl { display: grid; grid-template-columns: 140px 1fr; gap: 10px 16px; margin: 0; }
+    dt { color: var(--muted); }
+    dd { margin: 0; }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 28px 24px 44px;
+    }
+    @media (max-width: 600px) {
+      .hero, .info { padding: 28px 22px; }
+      dl { grid-template-columns: 1fr; gap: 4px; }
+      dd { margin-bottom: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">合同会社デュナシス / Dunasis LLC</div>
+      <nav>
+        <a href="#services">事業内容</a>
+        <a href="#company">会社概要</a>
+        <a href="mailto:info@dunasis.com">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="tag">Draft Preview · index2.html</div>
+      <h1>知と実装をつなぎ、新しい価値をかたちに</h1>
+      <p class="lead">
+        合同会社デュナシス（Dunasis LLC）は、研究開発支援、技術コンサルティング、
+        知的財産関連の調査・連携などを行う法人です。
+      </p>
+    </section>
+
+    <section id="services" class="grid">
+      <article class="card">
+        <h2>研究開発・技術支援</h2>
+        <p>仮説検証からプロトタイピング、外部機関との共同検討まで実務に即して支援します。</p>
+      </article>
+      <article class="card">
+        <h2>企画・調査・分析</h2>
+        <p>技術動向や制度面の整理を行い、意思決定に必要な論点を分かりやすくまとめます。</p>
+      </article>
+      <article class="card">
+        <h2>連携・窓口対応</h2>
+        <p>大学・企業・専門家との橋渡しや、プロジェクト初期の連絡窓口を担います。</p>
+      </article>
+    </section>
+
+    <section id="company" class="info">
+      <h2>会社概要</h2>
+      <dl>
+        <dt>商号</dt>
+        <dd>合同会社デュナシス（Dunasis LLC）</dd>
+        <dt>代表社員</dt>
+        <dd>宮本</dd>
+        <dt>連絡先</dt>
+        <dd><a href="mailto:info@dunasis.com">info@dunasis.com</a></dd>
+        <dt>ドメイン</dt>
+        <dd>dunasis.com</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Dunasis LLC. All rights reserved.
+  </footer>
+</body>
+</html>
